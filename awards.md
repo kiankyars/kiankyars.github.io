@@ -6,6 +6,8 @@ permalink: /awards/
 
 ## 2026
 
+- <span id="vercel-factory-orion-2026"></span>**First place, Vercel × Factory × Orion Sleep Hackathon** (December 13, 2026) — [Metropolis](https://metropolis-night-shift.vercel.app/)
+- <span id="holiday-agenthon-2026"></span>**First place, 1Password × Grok Bot Santa’s Agenthon** (December 12, 2026) — [Santa’s Print Shop](https://github.com/kiankyars/santas-print-shop)
 - <span id="open-agents-hackathon-2026"></span>**Winner, Open Agents Hackathon** (February 25, 2026) (International)
 - **Antler VC Residency** (February 11, 2026) (International)  
   Offered a position in the Antler VC residency, a highly selective global startup generator with a 0.3% acceptance rate.
