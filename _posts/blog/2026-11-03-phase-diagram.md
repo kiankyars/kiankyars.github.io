@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Can LLMs predict water's state?
+title: How well do language models predict water's state?
 date: 2026-11-03
 categories: machine_learning
 ---
