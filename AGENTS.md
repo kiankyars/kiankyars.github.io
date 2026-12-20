@@ -16,9 +16,7 @@ This project is a personal website and blog for Kian Kyars, hosted on GitHub Pag
 
 ## Currently reading
 
-`scripts/sync_currently_reading.py` writes `_data/currently_reading.json` from the Goodreads currently-reading RSS feed. GitHub Actions runs it daily.
-
-To keep the shelf working after the Goodreads profile is private, store the keyed RSS URL from the currently-reading shelf page (My Books → currently-reading → RSS at the bottom) as the repository secret `GOODREADS_RSS_URL`. Local runs still use the public feed if that env var is unset.
+`scripts/sync_currently_reading.py` reads Goodreads' public currently-reading widget and updates `_data/currently_reading.json` daily via GitHub Actions. Goodreads retired shelf RSS in October 2026. The widget needs no credentials. If its markup changes, keep the last successful shelf until the parser is updated.
 
 ## Development Workflows
 
